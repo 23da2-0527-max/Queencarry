@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831438137649",
+    "project_id": "queencarry-e7523",
+    "storage_bucket": "queencarry-e7523.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831438137649:android:e7c47f22f2736ffc23a810",
+        "android_client_info": {
+          "package_name": "com.example.queen_carry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1dDtMfC-AQxnKWAiOjU8cyodtVosOc2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
